@@ -55,7 +55,7 @@
       count=count + 1
        
       if(guess ===secretNumber) {document.getElementById("resultText").textContent = "大正解！もう一度遊ぼう！"
-                                ;history.push(count + "回目：" + "(正解！)")} else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
+                                ;history.push(count + "回目：" + guess + "(正解！)")} else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
                                     ;history.push(count + "回目：" + guess + "(これより小さいよ)")} else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ";history.push(count + "回目：" + guess + "(これより大きいよ)")}
       document.getElementById("logtext").innerHTML =history.join("<br>");
       if(guess ===secretNumber) {document.getElementById("backmenu").style.display = "block"} 
