@@ -25,7 +25,10 @@
          hp = 100;
          document.getElementById("hpText").textContent = "残りhp" + hp;
          document.getElementById("menuScreen").style.display = "none";
-         document.getElementById("gameScreen").style.display = "block"; 
+         document.getElementById("gameScreen").style.display = "block";
+         let pen = document.getElementById("my-first-canvas").getContext("2d");
+         pen.fillStyle = "black";
+         pen.fillRect(50, 100, 40, 40);
        });
 
        document.getElementById("Pay").addEventListener("click",function(){
