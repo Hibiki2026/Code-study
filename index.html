@@ -1,43 +1,28 @@
 <!DOCTYPE html>
 <html>
+  
+  <!-- 前提条件 -->
   <head>
     <meta charset="UTF-8">
-    <title>初めてのコード学習</title>
+    <title><storong>Hib数当てゲーム</storong>
   </head>
+  
+<!-- 中身 -->
   <body>
-    <div id="menuScreen">
-     <!-- メニュー画面 -->
-     <h1>ゲームを作りたい</h1>
-     <p id="message">画面クリックでジャンプ　障害物を避けろ！</p>
-     <p><button id="startBtn"><strong>START!</strong></button></p>
-    </div>
-    <div id="gameScreen" style="display: none;">
-      <!-- 最初の真っ白キャンバス -->
-      <canvas id="my-first-canvas" width="300" height="300"></canvas>
-      <p><button id="Pay">Pay💰</button></p>
-      <p id="hpText"></p>
-    </div>
-    
-      <script>
-        let hp = 100;
-       
-       document.getElementById("startBtn").addEventListener("click",function(){
-         hp = 100;
-         document.getElementById("hpText").textContent = "残りhp" + hp;
-         document.getElementById("menuScreen").style.display = "none";
-         document.getElementById("gameScreen").style.display = "block";
-         let pen = document.getElementById("my-first-canvas").getContext("2d");
-         pen.fillStyle = "black";
-         pen.fillRect(50, 100, 40, 40);
-       });
-
-       document.getElementById("Pay").addEventListener("click",function(){
-        hp = hp - 5;
-        document.getElementById("hpText").textContent = "残りHP" + hp;
-        if (hp <=0){
-         document.getElementById("hpText").textContent = "Game Over";
-        }
-        });
-      </script>
+   <div id=manu>
+    <h1><strong>Hib数当てゲーム</strong></h1>
+    <h2>1〜10の数字を当てよう！</h2>
+    <h3>ルール説明<br>数字を入れたら、それより<strong>大きい</strong>か<strong>小さい</strong>かを答えてくれるよ！</h3>
+    <p><button id=game-start>Game START！</button></p>
+   </div>
+   
+   <div id=game><style = none>
+    <p><inputtype="number" placeholder="あなたの考えた数字を入力､､､"></p>
+   </div>
   </body>
+
+  <!-- JavaScriptの内容 -->
+  <script>
+    
+  </script>
 </html>
