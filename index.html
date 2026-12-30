@@ -55,8 +55,8 @@
       count=count + 1
 　　　　if(guess>100){
          document.getElementById("resultText").textContent = "エラー　100以下にしてね";history.push(count + "回目：" + guess + "エラー100以下にしてね")
-         return;
-      document.getElementById("logtext").innerHTML =history.join("<br>");
+         document.getElementById("logtext").innerHTML =history.join("<br>");
+      　　return;
     }
        
       if(guess ===secretNumber) {document.getElementById("resultText").textContent = "大正解！もう一度遊ぼう！"
