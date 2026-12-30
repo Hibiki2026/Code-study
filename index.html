@@ -39,15 +39,13 @@
      });
       
       //答えるボタンを押した時
-     document.getElementById("answerBtn").addEventListner("click",function(){
-      guess = Number(document.getElementById("userInput").value);
-     });
+     document.getElementById("answerBtn").addEventListener("click",function(){
+      let guess = Number(document.getElementById("userInput").value);
 
       if(guess ===secretNumber) {document.getElementById("resultText").textContent = "大正解！もう一度遊ぼう！"
-                                }
-      else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
-                                    }
-      else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ"
+                                } else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
+                                    } else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ"
+                                     });
     </script>
   </body>
 </html>
