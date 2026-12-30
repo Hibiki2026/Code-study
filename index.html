@@ -53,13 +53,13 @@
      document.getElementById("answerBtn").addEventListener("click",function(){
       let guess = Number(document.getElementById("userInput").value);
       count=count + 1
-      if(guess >100){document.getElementById("resultText").textContent = "エラー　100以下にしてね"}
        
       if(guess ===secretNumber) {document.getElementById("resultText").textContent = "大正解！もう一度遊ぼう！"
                                 ;history.push(count + "回目：" + guess + "(正解！)")} else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
                                     ;history.push(count + "回目：" + guess + "(これより小さいよ)")} else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ";history.push(count + "回目：" + guess + "(これより大きいよ)")}
       document.getElementById("logtext").innerHTML =history.join("<br>");
       if(guess ===secretNumber) {document.getElementById("backmenu").style.display = "block"} 
+      if(guess >100){document.getElementById("resultText").textContent = "エラー　100以下にしてね"}
      });
       
        //メニューに戻る
