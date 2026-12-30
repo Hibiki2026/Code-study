@@ -48,7 +48,11 @@
                                 } else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
                                     } else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ"}
       if(guess ===secretNumber) {document.getElementById("backmenu").style.display = "block"}
-                                                                     });
+      
+       //メニューに戻る
+       document.getElementById("backmenu").addEventListener("click",function(){
+        document.getElementById("menu").style.display = "block";
+     });
     </script>
   </body>
 </html>
