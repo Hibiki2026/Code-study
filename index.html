@@ -8,22 +8,28 @@
     <div>
      <!-- メニュー画面 -->
      <h1>ゲームを作りたい</h1>
-     <p>画面クリックでジャンプ　障害物を避けろ！</p>
-     <p><a href="https://www.google.com/search?">Google検索はこちら</a>
-     <p><button><strong>START!</strong></button></p>
-     <p><input type="number" placeholder="年齢を入れてね"></p>
+     <p id="message">画面クリックでジャンプ　障害物を避けろ！</p>
+     <p id="hp Text">残りHP100</p>
+     <p><button id="startBtn"><strong>START!</strong></button></p>
     </div>
     <div>
      <!-- 最初の真っ白キャンバス -->
      <canvas id="my-first-canvas" width="300" height="300"></canvas>
+      <p><button id="Pay"><strong>Pay💰</strong></button></p>
     </div>
     <script>
-      let score = 100;
-      score = score + 50;
+      let hp = 100;
+     document.getElementById("startBtn").addEventListener("click",function(){
+     });
 
-      if (score>= 100) {
-        alert("クリア！❤️");
-      }
+     document.getElementById("Pay").addEventListener("click",function(){
+       
+       hp = hp - 5;
+        document.getElementById("hp Text").textContent = "残りHP" + hp;
+       if (hp <=0){
+            document.getElementById("hp Text").textContent = "Game Over";
+        }
+      });
     </script>
   </body>
 </html>
