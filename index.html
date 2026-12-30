@@ -7,21 +7,23 @@
     <title>Hib数当てゲーム</title>
   </head>
   
-<!-- 中身 -->
+  <!-- 中身 -->
   <body>
     <h1><strong>Hib数当てゲーム</strong></h1>
-   <div id="menu">
+    <!-- メニュー画面 -->
+    <div id="menu">
      <h2>1〜100の数字を当てよう！</h2>
      <p>--ルール説明--<br>数字を入れたら、それより<strong>大きい</strong>か<strong>小さい</strong>かを答えてくれるよ！</p>
      <p><button id="game-start">GAME START！</button></p>
-     <p id="logtext"></p>
    </div>
-   
+
+   <!-- ゲーム画面 -->
    <div id="game" style="display: none;">
      <p>--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--</p>
      <p><input id="userInput" type="number" placeholder="あなたの考えた数字を入力､､､"></p>
      <p><button id="answerBtn">予想する！</button></p>
-     <p id="resultText">ここに答えが出るよ</p>
+     <p id="resultText">答えは何かな？</p>
+     <p id="logtext"></p>
      <p><button id="backmenu">メニューに戻る</button></p>
    </div>
 
