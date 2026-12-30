@@ -24,7 +24,7 @@
 
    <!-- ゲーム画面 -->
    <div id="game" style="display: none;">
-     <p>--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--</p>
+     <p>*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*--~--*</p>
      <p><input id="userInput" type="number" placeholder="あなたの考えた数字を入力､､､"></p>
      <p><button id="answerBtn">予想する！</button></p>
      <p id="resultText">答えは何かな？</p>
@@ -59,7 +59,7 @@
       let guess = Number(document.getElementById("userInput").value);
       count=count + 1
 　　　　if(guess>100){
-         document.getElementById("resultText").textContent = "エラー　100以下にしてね";history.push(count + "回目：" + guess + "エラー100以下にしてね")
+         document.getElementById("resultText").textContent = " エラー　100以下にしてね";history.push(count + "回目：" + guess + "エラー100以下にしてね")
          document.getElementById("logtext").innerHTML =history.join("<br>");
       　　return;
     }
