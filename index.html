@@ -5,35 +5,36 @@
     <title>初めてのコード学習</title>
   </head>
   <body>
-    <div>
+    <div id="menuScreen">
      <!-- メニュー画面 -->
      <h1>ゲームを作りたい</h1>
      <p id="message">画面クリックでジャンプ　障害物を避けろ！</p>
-     <p id="hpText"></p>
      <p><button id="startBtn"><strong>START!</strong></button></p>
     </div>
-    <div>
-     <!-- 最初の真っ白キャンバス -->
-     <canvas id="my-first-canvas" width="300" height="300"></canvas>
-      <p><button id="Pay"></button></p>
+    <div id="gameScreen" style="display: none;">
+      <!-- 最初の真っ白キャンバス -->
+      <canvas id="my-first-canvas" width="300" height="300"></canvas>
+      <p><button id="Pay">Pay💰</button></p>
+      <p id="hpText"></p>
     </div>
     
-    <script>
-      let hp = 100;
-      
-     document.getElementById("startBtn").addEventListener("click",function(){
-       hp = 100;
-       document.getElementById("hpText").textContent = "残りhp" + hp;
-       document.getElementById("Pay").textContent = "Pay💰";
-     });
+      <script>
+        let hp = 100;
+       
+       document.getElementById("startBtn").addEventListener("click",function(){
+         hp = 100;
+         document.getElementById("hpText").textContent = "残りhp" + hp;
+         document.getElementById("menuScreen").style.display = "none";
+         document.getElementById("gameScreen").style.display = "block"; 
+       });
 
-     document.getElementById("Pay").addEventListener("click",function(){
-      hp = hp - 5;
-      document.getElementById("hpText").textContent = "残りHP" + hp;
-      if (hp <=0){
-       document.getElementById("hpText").textContent = "Game Over";
-      }
-      });
-    </script>
+       document.getElementById("Pay").addEventListener("click",function(){
+        hp = hp - 5;
+        document.getElementById("hpText").textContent = "残りHP" + hp;
+        if (hp <=0){
+         document.getElementById("hpText").textContent = "Game Over";
+        }
+        });
+      </script>
   </body>
 </html>
