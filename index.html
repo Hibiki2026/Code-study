@@ -59,7 +59,7 @@
       let guess = Number(document.getElementById("userInput").value);
       count=count + 1
 　　　　if(guess>100){
-         document.getElementById("resultText").innerHTML = " エラー　100以下にしてね";history.push(count + "回目：" + guess +("<br>")エラー　100以下にしてね)
+         document.getElementById("resultText").textContent = " エラー　100以下にしてね";history.push(count + "回目：" + guess )
          document.getElementById("logtext").innerHTML =history.join("<br>");
       　　return;
     }
