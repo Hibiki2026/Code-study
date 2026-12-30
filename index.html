@@ -21,7 +21,7 @@
      <p><input id="userInput" type="number" placeholder="あなたの考えた数字を入力､､､"></p>
      <p><button id="answerBtn">予想する！</button></p>
      <p id="resultText">ここに答えが出るよ</p>
-     <p><button id="back menu"></button></p>
+     <p><button id="backmenu"></button></p>
    </div>
 
 <!-- JavaScriptの内容 -->
@@ -46,9 +46,9 @@
 
       if(guess ===secretNumber) {document.getElementById("resultText").textContent = "大正解！もう一度遊ぼう！"
                                 } else if (guess > secretNumber) {document.getElementById("resultText").textContent = "もう少し小さいよ"
-                                    } else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ"}
-                                     });
-      if(guess ===secretNumber) {document.getElementById("back menu).style.display = block}
+                                    } else if (guess < secretNumber) {document.getElementById("resultText").textContent = "もう少し大きいよ“}
+      if(guess ===secretNumber) {document.getElementById("backmenu").style.display = "block"}
+                                                                     });
     </script>
   </body>
 </html>
