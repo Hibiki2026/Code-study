@@ -5,5 +5,18 @@
 </head>
 
 <body>
-  <>
+  <div id="menu">
+    <h1>僕からのコメント</h1>
+    <button id="look">僕からのコメントを見る</button>
+  </div>
+
+  <div id="comment" style.display = "none">
+    <p>色々とごめんなさい</p>
+  </div>
+
+  <script>
+    document.getElementById("look").addEventListener("click", function{
+      document.getElementById("comment").style.display = "block"
+    });
+  </script>
 </body>
