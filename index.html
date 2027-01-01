@@ -15,7 +15,7 @@
   <!--コメントページ-->
   <div id="comment" style="display: none">
     <p>色々とごめんなさい</p>
-    <p><button id=back><strong>メニューに戻る</strong>strong></button></p>
+    <p><button id=back><strong>メニューに戻る</strong></button></p>
   </div>
 
   <!--提案ページ-->
@@ -32,24 +32,29 @@
   </div>
 
   <script>
+    
+    //コメントを見るボタンが押された時の動き
     document.getElementById("look").addEventListener("click",function(){
       document.getElementById("comment").style.display = "block";
       document.getElementById("menu").style.display = "none";
     });
 
+    //僕からの提案ボタンが押された時の動き
     document.getElementById("idea").addEventListener("click",function(){
       document.getElementById("ideascreen").style.display = "block";
       document.getElementById("menu").style.display = "none";
     });
 
+    //このページについてが押された時の動き
     document.getElementById("whatis").addEventListener("click", function(){
       document.getElementById("what").style.display = "block";
       document.getElementById("menu").style.display = "none";
     });
 
+    //メニューに戻るボタンが押された時の動き
     document.getElementById("back").addEventListener("click", function(){
+      document.getElementById("menu").style.display = "block"
       document.getElementById("comment", "ideascreen", "what").style.display = "none"
-      document.getElementById("menu").style.display = "bloke"
     })
   </script>
 </body>
