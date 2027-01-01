@@ -9,23 +9,33 @@
     <h1>僕からのコメント</h1>
     <p><button id="look">僕からのコメントを見る</button></p>
     <p><button id="idea">僕からの提案を見る</button></p>
+    <p><button id="whatis">このページについて</button></p>
   </div>
 
   <div id="comment" style="display: none">
     <p>色々とごめんなさい</p>
   </div>
 
-  <div id=ideascreen style="display: none">
+  <div id="ideascreen" style="display: none">
     <p>水野はまだ<strong>絶賛喧嘩中</strong>と思ってるから、<br>それについてなんか<strong>ドッキリ</strong>しよ</p>
+  </div>
+
+  <div id="what" style="display: none">
+    <h1>--このページについて--<br></h1>
   </div>
 
   <script>
     document.getElementById("look").addEventListener("click",function(){
       document.getElementById("comment").style.display = "block";
+      if 
     });
 
     document.getElementById("idea").addEventListener("click",function(){
       document.getElementById("ideascreen").style.display = "block";
+    });
+
+    document.getElementById("whatis").addEventListener("click", function(){
+      document.getElementById("what").style.display = "block";
     });
   </script>
 </body>
