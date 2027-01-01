@@ -12,30 +12,39 @@
     <p><button id="whatis">このページについて</button></p>
   </div>
 
+  <!--コメントページ-->
   <div id="comment" style="display: none">
     <p>色々とごめんなさい</p>
   </div>
 
+  <!--提案ページ-->
   <div id="ideascreen" style="display: none">
     <p>水野はまだ<strong>絶賛喧嘩中</strong>と思ってるから、<br>それについてなんか<strong>ドッキリ</strong>しよ</p>
   </div>
 
+  <!--ページについて-->
   <div id="what" style="display: none">
     <h1>--このページについて--<br></h1>
+    <p>このページは管理者nによって、最高管理者向けに自力で作られたものであり、<br>このページのことを褒める以外のことをしてはならないものとする。</p>
   </div>
 
   <script>
     document.getElementById("look").addEventListener("click",function(){
       document.getElementById("comment").style.display = "block";
-      if 
+      if {("ideascreen", "what").style.display = "block";
+         document.getElementById("ideascreen", "what").style.display = "none"}
     });
 
     document.getElementById("idea").addEventListener("click",function(){
       document.getElementById("ideascreen").style.display = "block";
+      if {("comment", "what").style.display = "block";
+         document.getElementById("comment", "what").style.display = "none"}
     });
 
     document.getElementById("whatis").addEventListener("click", function(){
       document.getElementById("what").style.display = "block";
+      if {("comment", "ideascreen").style.display = "block";
+         document.getElementById("comment", "ideascreen").style.display = "none"}
     });
   </script>
 </body>
